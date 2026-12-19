@@ -1,0 +1,3 @@
+309 catalogue entries, 309 unique bodies, 30/30 shelves, 29 packs, 97,500,445 decoded bytes
+48 German, 261 English
+0 errors, 0 metadata warnings

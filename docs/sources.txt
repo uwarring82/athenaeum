@@ -1,0 +1,17 @@
+The Athenaeum / Garden Room
+
+The 309 digital texts are bundled here as individual gzip streams. Each retains its full Project Gutenberg header and licence. The reading view reflows type, spacing and page breaks. It does not reproduce the original printed leaves, scans, diagrams or mathematical typography. L opens the included plain text. G opens the catalogue record with the other original formats. The front matter of the nine featured titles is also accessible by turning backwards from their title page.
+
+The file catalogue.json records the title, author, language, case and row of every digital text. The url field points to the source used. Titles sometimes use shortened forms. Reference works contain historical language and knowledge. Each sha256 value covers the complete UTF-8 bytes after line-ending normalization to LF, before compression. Added titles come from the San Diego Gutenberg mirror. Their offsets and lengths in the row packs are in bytes. The nine initial titles are stored as base64 gzip in ID.json.
+
+Eight covers from Project Gutenberg digital editions use the files at
+https://www.gutenberg.org/files/ID/ID-h/images/cover.jpg
+IDs 1342, 11, 1661, 345, 120, 74, 2701 and 84. These may be later editions or digital artwork. The 1911 historical encyclopedia (ID 200) and the additional 300 volumes have new Athenaeum bindings. The room, clock, bookcases and bindings are contemporary interpretations. The garden and carpet are generated scene textures.
+
+Map base for the globe: NASA Earth Observatory, July 2004 Blue Marble, Reto Stöckli, NASA GSFC
+https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/bmng-base/july/world.200407.3x5400x2700.jpg
+Wood and floor textures: Poly Haven, CC0
+https://polyhaven.com/a/walnut_veneer
+https://polyhaven.com/a/dark_wood
+https://polyhaven.com/a/herringbone_parquet
+Rendering: Three.js r160 and BufferGeometryUtils, MIT, see LICENSE.txt

@@ -1,0 +1,88 @@
+#ath-register{
+ position:fixed;inset:0 auto auto 0;border:none;margin:0;padding:0;
+ width:100%;height:100%;max-width:none;max-height:none;overflow:hidden;
+ background:transparent;color:#322718;
+ font:16px Georgia,"Times New Roman",serif;
+ -webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:none;text-size-adjust:none;
+ -webkit-touch-callout:none;touch-action:none;user-select:none;-webkit-user-select:none;
+}
+#ath-register[open]{display:grid;place-items:center}
+#ath-register::backdrop{background:radial-gradient(ellipse,#27120735,#0f0604b0)}
+#ath-register *{box-sizing:border-box}
+#ath-register section{
+ width:min(660px,calc(100% - 48px));height:min(930px,calc(100% - 74px));
+ display:grid;grid-template-rows:auto minmax(0,1fr) 45px;
+ padding:clamp(14px,3vh,28px) clamp(16px,5.4vw,47px) 2px;
+ position:relative;isolation:isolate;border-radius:6px 3px 4px 8px;
+ background:
+ linear-gradient(90deg,#502b126b,#3418081a 3%,transparent 7%,transparent 94%,#6e442326 100%),
+ radial-gradient(ellipse at 42% 42%,#fff8e4,#f2e5c9 69%,#d1b894);
+ box-shadow:inset 0 0 5px #5e391e7d,2px 2px #ad956d,3px 3px #eedbb9,4px 4px #a08764,
+  5px 5px #f4e3bd,6px 6px #9f875d,0 3px 0 12px #163c34,0 4px 0 13px #836534,
+  0 6px 0 14px #0e231e,4px 13px 10px 11px #1c0c0680,13px 30px 44px 21px #10070377;
+}
+#ath-register section:before{
+ content:"";inset:0;position:absolute;pointer-events:none;z-index:-1;opacity:.24;mix-blend-mode:multiply;
+ background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260'%3E%3Cfilter id='grain'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.4 .6' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Cpath d='M0 0H260V260H0Z' filter='url(%23grain)'/%3E%3C/svg%3E")
+}
+#ath-register header div,#ath-register label,#ath-register footer{
+ display:flex;align-items:center;justify-content:space-between;color:#62492e
+}
+#ath-register header div{
+ border-bottom:3px double #956d3f87;padding-bottom:7px;letter-spacing:.11em;font-variant:small-caps;font-size:15px;
+}
+#ath-register header h1{
+ margin:clamp(6px,1.3vh,14px) 0;color:#23483f;text-align:center;
+ font:normal clamp(27px,4.7vh,46px)/1.07 Georgia,"Times New Roman",serif;letter-spacing:.02em;
+}
+#ath-register label{
+ font-size:14px;letter-spacing:.04em;font-variant:small-caps;
+ border-bottom:1px solid #79512ac2;padding:0 0 3px;white-space:nowrap;gap:12px;
+}
+#ath-register input{
+ cursor:text;min-width:0;width:100%;font:italic 18px/1.6 Georgia,serif;
+ border:none;outline:none;border-radius:0;color:#23483f;background:none;
+ padding:0;user-select:text;-webkit-user-select:text;
+}
+#ath-register input::placeholder{opacity:1;color:#755e42}
+#ath-register label:focus-within{border-color:#1d503f;box-shadow:0 1px #1d503f}
+#ath-register button{
+ appearance:none;-webkit-appearance:none;background:transparent;
+ border:none;border-radius:0;color:inherit;cursor:pointer;font:inherit;padding:0;
+}
+#ath-register button:focus-visible{outline:1px solid #326c56;outline-offset:-1px}
+#ath-register .rg-list{
+ overflow:hidden;background:repeating-linear-gradient(transparent 0 calc(var(--line) - 1px),#70502c4d calc(var(--line) - 1px) var(--line));
+}
+#ath-register .rg-list p{text-align:center;font-style:italic;line-height:2;color:#684e2e}
+#ath-register .rg-entry{
+ display:flex;align-items:center;gap:10px;justify-content:space-between;
+ width:100%;height:var(--line);text-align:left;
+}
+#ath-register .rg-entry span{min-width:0}
+#ath-register strong,#ath-register em{display:block;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+#ath-register strong{font-weight:400;font-size:clamp(16px,2.4vh,20px)}
+#ath-register em{font-size:clamp(14px,2vh,16px);color:#705336;margin-top:1px}
+#ath-register i{flex:none;color:#71442d;font-size:16px;letter-spacing:.09em;padding-right:.22em}
+#ath-register footer{font-size:16px}
+#ath-register footer button{font-style:italic;width:32%;height:100%;text-align:left}
+#ath-register footer button:last-child{text-align:right}
+#ath-register footer span{font-size:14px;white-space:nowrap;cursor:pointer}
+#ath-register .rg-low{padding-top:10px;height:calc(100% - 49px);grid-template-rows:auto minmax(0,1fr) 33px}
+#ath-register .rg-low h1,#ath-register .rg-tiny header div{display:none}
+#ath-register .rg-low header div{padding-bottom:3px;font-size:14px}
+#ath-register .rg-low input{font-size:16px;line-height:1.55}
+#ath-register .rg-low strong{font-size:16px}
+#ath-register .rg-low em{font-size:14px}
+@media (hover:hover){
+ #ath-register .rg-entry:hover{background:#30654f11;color:#1d503f}
+ #ath-register button:hover:not(:disabled) strong,#ath-register footer button:hover{text-decoration:underline;text-underline-offset:2px}
+}
+@media (prefers-reduced-motion:no-preference){
+ #ath-register section{animation:rg-open .32s ease-out both}
+ @keyframes rg-open{from{opacity:0;transform:translateY(12px) scale(.96)}to{opacity:1;transform:none}}
+}
+@media (max-width:620px) and (min-height:530px){
+ #ath-register strong{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;line-height:1.04;font-size:16px;overflow-wrap:anywhere}
+ #ath-register em{font-size:14px}
+}

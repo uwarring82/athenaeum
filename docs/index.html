@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="author" href="sources.txt"><title>The Athenaeum · Garden Room</title><meta name="theme-color" content="#170e09">
+<style>
+html,body{background:#180e0a;margin:0;overscroll-behavior:none;height:100%;overflow:hidden;color:#f6dfa9}
+#world,#stage,#veil,#shade{position:fixed;inset:0;width:100%;height:100%;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+#shade{background:radial-gradient(ellipse at 54% 46%,transparent 42%,#1407041f 76%,#0e06065e 110%);pointer-events:none}
+#veil{display:grid;place-items:center;z-index:9;background:radial-gradient(ellipse,#3b2114,#100906);text-align:center;transition:opacity .55s;pointer-events:none}
+#veil div{font:clamp(34px,6vw,84px) Georgia,serif;text-shadow:0 2px 6px black}#veil div:before,#veil div:after{content:"";display:block;width:60%;height:3px;border-block:1px solid #ba904c;margin:18px auto}
+</style><link rel="stylesheet" href="reader.css"><link rel="stylesheet" href="register.css"></head>
+<body><main id="world" aria-label="The Athenaeum. Drag to look, tap the floor to walk or use WASD. Pick any book and tap again to read. Open the catalogue with slash."></main><div id="shade"></div>
+<div id="veil"><div>The Athenaeum</div></div>
+<script type="module" src="main.js"></script></body></html>
